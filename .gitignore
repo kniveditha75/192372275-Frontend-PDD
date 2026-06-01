@@ -1,0 +1,43 @@
+# ── Gradle Build Outputs ──────────────────────────────────────────────────────
+.gradle/
+build/
+app/build/
+**/build/
+
+# ── Local Configuration (machine-specific, never commit) ──────────────────────
+local.properties
+*.local.properties
+
+# ── IntelliJ / Android Studio ─────────────────────────────────────────────────
+.idea/
+*.iml
+*.iws
+*.ipr
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+captures/
+
+# ── Kotlin / Java generated files ─────────────────────────────────────────────
+*.class
+*.dex
+
+# ── Android Signing / Keystore (NEVER commit private keys) ───────────────────
+*.jks
+*.keystore
+keystore.properties
+release-keystore.jks
+
+# ── APK / AAB build artifacts ─────────────────────────────────────────────────
+*.apk
+*.aab
+*.ap_
+
+# ── NDK / CMake ───────────────────────────────────────────────────────────────
+.externalNativeBuild/
+.cxx/
+obj/
+
+# ── Profiling / Lint ──────────────────────────────────────────────────────────
+*.hprof
+lint/
